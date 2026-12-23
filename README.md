@@ -4,7 +4,7 @@
 
 Welcome to my personal portfolio repository! This project showcases my technical skills, development journey, projects, education, and experience in Computer Science and Artificial Intelligence.
 
-🌐 **Live Portfolio:** [Visit My Portfolio](YOUR_VERCEL_URL)
+🌐 **Live Portfolio:** [Visit My Portfolio](https://khabeer-portfolio.vercel.app/)
 
 ---
 
@@ -101,7 +101,7 @@ Currently pursuing third year.
 
 - **GitHub:** [@khabeershaik](https://github.com/khabeershaik)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/khabeer-shaik-1757b4349/)
-- **Portfolio:** [Visit My Website](YOUR_VERCEL_URL)
+- **Portfolio:** [Visit My Website](https://khabeer-portfolio.vercel.app/)
 
 ---
 
