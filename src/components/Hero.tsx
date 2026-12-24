@@ -60,7 +60,8 @@ export default function Hero() {
             </a>
             <a
               href="/documents/Khabeer_Shaik_Resume.pdf"
-              download="Khabeer_Shaik_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-secondary w-full sm:w-auto"
             >
               <Download size={16} /> Download Resume
